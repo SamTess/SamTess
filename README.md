@@ -57,7 +57,7 @@ Plugin-based architecture, scene config via libconfig++, renders to PPM
 ## 🌍 Connect with Me
 - 🌐 [Portfolio](https://samtess.github.io)  
 - 📧 [samuel.tesson@epitech.eu](mailto:samuel.tesson@epitech.eu)  
-- 💼 LinkedIn coming soon...  
+- 💼 [Linkedin](https://www.linkedin.com/in/samuel-tesson/)
 
 ---
 
