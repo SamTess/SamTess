@@ -32,17 +32,15 @@
 
 ## 🏗️ Projects I'm Proud Of
 
-🔹 **[PAMOA](#)** – *Project Management Web App*  
-Built full-stack (Angular + .NET 8 + Oracle) for Crédit Mutuel Leasing  
-→ Multi-project dashboards, roles & permissions, predictive indicators, automated PDF/Excel exports  
+🔹 **PAMOA** – *Project Management Web App*
+Built full-stack (Angular + .NET 8 + Oracle) for Crédit Mutuel Leasing
+→ Multi-project dashboards, roles & permissions, predictive indicators, automated PDF/Excel exports
+(intern project = no code sry)
 
-🔹 **NanoTekSpice** – *Digital Circuit Simulator*  
-C++ project simulating logic gates & electronic components with **Factory** & **Composite** design patterns  
-
-🔹 **Zappy** – *Multiplayer AI Game Server*  
+🔹 **[Zappy](https://github.com/SamTess/Zappy)** – *Multiplayer AI Game Server*  
 C network server with socket multiplexing (`select()`), AI clients, and a custom game protocol  
 
-🔹 **Raytracer** – *C++ Raytracing Engine*  
+🔹 **[Raytracer](https://github.com/SamTess/Raytracer)** – *C++ Raytracing Engine*  
 Plugin-based architecture, scene config via libconfig++, renders to PPM  
 
 ---
