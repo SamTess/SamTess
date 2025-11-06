@@ -47,8 +47,7 @@ Plugin-based architecture, scene config via libconfig++, renders to PPM
 
 ## 📊 GitHub Stats
 
-![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=samtess&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=samtess&layout=compact&theme=tokyonight)
+![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=samtess&show_icons=true&theme=tokyonight) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=samtess&layout=compact&theme=tokyonight)
 
 ---
 
